@@ -1,4 +1,4 @@
-public class ThrowTryCatchDemo {
+public class ThrowTryCatch {
     public static void main(String[] args) {
         try {
             int age = 15;
