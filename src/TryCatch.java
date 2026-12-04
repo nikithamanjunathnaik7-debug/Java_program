@@ -1,4 +1,4 @@
-public class TryCatchDemo {
+public class TryCatch {
     public static void main(String[] args) {
         try {
             int result = 10 / 0;
