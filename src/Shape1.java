@@ -1,4 +1,4 @@
-public class Shape_ {
+public class Shape1 {
     void draw() {
         System.out.println("Drawing Shape");
     }
@@ -8,7 +8,7 @@ public class Shape_ {
     }
 }
 
-    class Circle2 extends Shape_ {
+    class Circle2 extends Shape1 {
         void draw() {
             System.out.println("Drawing Circle");
         }
@@ -18,7 +18,7 @@ public class Shape_ {
         }
     }
 
-    class Triangle3 extends Shape_ {
+    class Triangle3 extends Shape1 {
         void draw() {
             System.out.println("Drawing Triangle");
         }
@@ -28,7 +28,7 @@ public class Shape_ {
         }
     }
 
-    class Square3 extends Shape_ {
+    class Square3 extends Shape1{
         void draw() {
             System.out.println("Drawing Square");
         }
