@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-    public class Student_ {
+    public class Student2 {
         String usn, name, branch;
         long phone;
 
@@ -34,10 +34,10 @@ import java.util.Scanner;
             int n = sc.nextInt();
             sc.nextLine();
 
-            Student_ s[] = new Student_ [n];
+            Student2 s[] = new Student2 [n];
 
             for (int i = 0; i < n; i++) {
-                s[i] = new Student_();
+                s[i] = new Student2 ();
                 s[i].getDetails();
             }
 
